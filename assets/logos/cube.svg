@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="a" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 1000">
+  <defs>
+    <clipPath id="b">
+      <path d="M70.78,150.48l583.6-82.02-1.17,629.89-583.6,82.02,1.17-629.89ZM641.77,687.63l1.12-605.19L82.19,161.24l-1.12,605.19,560.71-78.8" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="c">
+      <path d="M363.82,309.89l583.6-82.02-1.17,629.89-583.6,82.02,1.17-629.89ZM934.81,847.04l1.12-605.19-560.71,78.8-1.12,605.19,560.71-78.8" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="d">
+      <polygon points="363.82 309.89 70.78 150.48 654.38 68.46 947.42 227.88 363.82 309.89" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="e">
+      <polygon points="947.42 227.88 946.25 857.77 653.21 698.36 654.38 68.46 947.42 227.88" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="f">
+      <polygon points="946.25 857.77 362.65 939.79 69.61 780.37 653.21 698.36 946.25 857.77" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="g">
+      <polygon points="362.65 939.79 69.61 780.37 70.78 150.48 363.82 309.89 362.65 939.79" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="h">
+      <polygon points="934.81 847.04 641.77 687.63 642.9 82.44 935.94 241.85 934.81 847.04" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="i">
+      <polygon points="935.94 241.85 375.23 320.65 82.19 161.24 642.9 82.44 935.94 241.85" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="j">
+      <polygon points="375.23 320.65 374.11 925.84 81.07 766.43 82.19 161.24 375.23 320.65" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="k">
+      <polygon points="374.11 925.84 81.07 766.43 641.77 687.63 934.81 847.04 374.11 925.84" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="l">
+      <path d="M173.96,271.94l408.55-57.42-.82,440.96-408.55,57.42.82-440.96ZM573.69,647.97l.79-423.67-392.53,55.17-.79,423.67,392.53-55.17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="m">
+      <path d="M379.11,383.54l408.55-57.42-.82,440.96-408.55,57.42.82-440.96ZM778.84,759.57l.79-423.67-392.53,55.17-.79,423.67,392.53-55.17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="n">
+      <polygon points="379.11 383.54 173.96 271.94 582.51 214.52 787.66 326.12 379.11 383.54" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="o">
+      <polygon points="787.66 326.12 786.84 767.08 581.7 655.48 582.51 214.52 787.66 326.12" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="p">
+      <polygon points="786.84 767.08 378.29 824.5 173.15 712.9 581.7 655.48 786.84 767.08" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="q">
+      <polygon points="378.29 824.5 173.15 712.9 173.96 271.94 379.11 383.54 378.29 824.5" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="r">
+      <polygon points="778.84 759.57 573.69 647.97 574.48 224.31 779.62 335.9 778.84 759.57" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="s">
+      <polygon points="779.62 335.9 387.1 391.07 181.95 279.47 574.48 224.31 779.62 335.9" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="t">
+      <polygon points="387.1 391.07 386.31 814.74 181.16 703.14 181.95 279.47 387.1 391.07" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+    <clipPath id="u">
+      <polygon points="386.31 814.74 181.16 703.14 573.69 647.97 778.84 759.57 386.31 814.74" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </clipPath>
+  </defs>
+  <g style="isolation: isolate;">
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#b);">
+        <path d="M70.78,150.48l583.6-82.02-1.17,629.89-583.6,82.02,1.17-629.89ZM641.77,687.63l1.12-605.19L82.19,161.24l-1.12,605.19,560.71-78.8" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <path d="M70.78,150.48l583.6-82.02-1.17,629.89-583.6,82.02,1.17-629.89ZM641.77,687.63l1.12-605.19L82.19,161.24l-1.12,605.19,560.71-78.8" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#c);">
+        <path d="M363.82,309.89l583.6-82.02-1.17,629.89-583.6,82.02,1.17-629.89ZM934.81,847.04l1.12-605.19-560.71,78.8-1.12,605.19,560.71-78.8" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <path d="M363.82,309.89l583.6-82.02-1.17,629.89-583.6,82.02,1.17-629.89ZM934.81,847.04l1.12-605.19-560.71,78.8-1.12,605.19,560.71-78.8" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#d);">
+        <polygon points="363.82 309.89 70.78 150.48 654.38 68.46 947.42 227.88 363.82 309.89" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="363.82 309.89 70.78 150.48 654.38 68.46 947.42 227.88 363.82 309.89" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#e);">
+        <polygon points="947.42 227.88 946.25 857.77 653.21 698.36 654.38 68.46 947.42 227.88" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="947.42 227.88 946.25 857.77 653.21 698.36 654.38 68.46 947.42 227.88" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#f);">
+        <polygon points="946.25 857.77 362.65 939.79 69.61 780.37 653.21 698.36 946.25 857.77" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="946.25 857.77 362.65 939.79 69.61 780.37 653.21 698.36 946.25 857.77" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#g);">
+        <polygon points="362.65 939.79 69.61 780.37 70.78 150.48 363.82 309.89 362.65 939.79" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="362.65 939.79 69.61 780.37 70.78 150.48 363.82 309.89 362.65 939.79" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#h);">
+        <polygon points="934.81 847.04 641.77 687.63 642.9 82.44 935.94 241.85 934.81 847.04" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="934.81 847.04 641.77 687.63 642.9 82.44 935.94 241.85 934.81 847.04" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#i);">
+        <polygon points="935.94 241.85 375.23 320.65 82.19 161.24 642.9 82.44 935.94 241.85" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="935.94 241.85 375.23 320.65 82.19 161.24 642.9 82.44 935.94 241.85" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#j);">
+        <polygon points="375.23 320.65 374.11 925.84 81.07 766.43 82.19 161.24 375.23 320.65" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="375.23 320.65 374.11 925.84 81.07 766.43 82.19 161.24 375.23 320.65" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#k);">
+        <polygon points="374.11 925.84 81.07 766.43 641.77 687.63 934.81 847.04 374.11 925.84" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="374.11 925.84 81.07 766.43 641.77 687.63 934.81 847.04 374.11 925.84" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+  </g>
+  <g style="isolation: isolate;">
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#l);">
+        <path d="M173.96,271.94l408.55-57.42-.82,440.96-408.55,57.42.82-440.96ZM573.69,647.97l.79-423.67-392.53,55.17-.79,423.67,392.53-55.17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <path d="M173.96,271.94l408.55-57.42-.82,440.96-408.55,57.42.82-440.96ZM573.69,647.97l.79-423.67-392.53,55.17-.79,423.67,392.53-55.17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#m);">
+        <path d="M379.11,383.54l408.55-57.42-.82,440.96-408.55,57.42.82-440.96ZM778.84,759.57l.79-423.67-392.53,55.17-.79,423.67,392.53-55.17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <path d="M379.11,383.54l408.55-57.42-.82,440.96-408.55,57.42.82-440.96ZM778.84,759.57l.79-423.67-392.53,55.17-.79,423.67,392.53-55.17" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#n);">
+        <polygon points="379.11 383.54 173.96 271.94 582.51 214.52 787.66 326.12 379.11 383.54" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="379.11 383.54 173.96 271.94 582.51 214.52 787.66 326.12 379.11 383.54" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#o);">
+        <polygon points="787.66 326.12 786.84 767.08 581.7 655.48 582.51 214.52 787.66 326.12" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="787.66 326.12 786.84 767.08 581.7 655.48 582.51 214.52 787.66 326.12" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#p);">
+        <polygon points="786.84 767.08 378.29 824.5 173.15 712.9 581.7 655.48 786.84 767.08" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="786.84 767.08 378.29 824.5 173.15 712.9 581.7 655.48 786.84 767.08" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#q);">
+        <polygon points="378.29 824.5 173.15 712.9 173.96 271.94 379.11 383.54 378.29 824.5" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="378.29 824.5 173.15 712.9 173.96 271.94 379.11 383.54 378.29 824.5" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#r);">
+        <polygon points="778.84 759.57 573.69 647.97 574.48 224.31 779.62 335.9 778.84 759.57" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="778.84 759.57 573.69 647.97 574.48 224.31 779.62 335.9 778.84 759.57" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#s);">
+        <polygon points="779.62 335.9 387.1 391.07 181.95 279.47 574.48 224.31 779.62 335.9" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="779.62 335.9 387.1 391.07 181.95 279.47 574.48 224.31 779.62 335.9" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#t);">
+        <polygon points="387.1 391.07 386.31 814.74 181.16 703.14 181.95 279.47 387.1 391.07" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="387.1 391.07 386.31 814.74 181.16 703.14 181.95 279.47 387.1 391.07" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+    <g style="isolation: isolate;">
+      <g style="clip-path: url(#u);">
+        <polygon points="386.31 814.74 181.16 703.14 573.69 647.97 778.84 759.57 386.31 814.74" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+      </g>
+      <polygon points="386.31 814.74 181.16 703.14 573.69 647.97 778.84 759.57 386.31 814.74" style="fill: none; stroke: #fff; stroke-linecap: round; stroke-linejoin: round; stroke-width: 18px;"/>
+    </g>
+  </g>
+</svg>

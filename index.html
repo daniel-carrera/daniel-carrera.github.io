@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Carrera</title>
+<meta name="description" content="Software engineer. Two and a half years at Oracle on Siebel's retrieval pipeline and multi-agent harness. Since 2026: a field rover, robot arms, and forward-deployed software at a precast plant.">
+<meta name="theme-color" content="#0A0C11">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Daniel Carrera">
+<meta property="og:description" content="Software engineer. Two and a half years at Oracle on Siebel's retrieval pipeline and multi-agent harness. Since 2026: a field rover, robot arms, and forward-deployed software at a precast plant.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&amp;display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<noscript><style>.sx-exp{grid-template-rows:1fr}.sx-exp>div{visibility:visible}.sx-body{opacity:1;transform:none}.sx-plus,.sx-seg,.sx-ctl,.sx-pp{display:none}.sx-figs>div{display:block;margin-top:14px}</style></noscript>
+</head>
+<body>
+<a class="sx-skip" href="#work">Skip to the work</a>
+<header class="sx-bar"><div class="sx-bn sx-d">Daniel Carrera</div><nav aria-label="Profiles"><a href="https://github.com/daniel-carrera">GitHub</a><a href="https://linkedin.com/in/danielxcarrera">LinkedIn</a></nav></header>
+<main>
+<div class="sx-top"><h1 class="sx-h1 sx-d">Daniel Carrera</h1><p class="sx-intro sx-d"><span>Software engineer.</span> Two and a half years at Oracle on Siebel's retrieval pipeline and multi-agent harness. Since 2026: a field rover, robot arms, and forward-deployed software at a precast plant.</p></div>
+<div class="sx-two"><p class="sx-p"><strong>I write the critical components in Python and C++,</strong> with AI coding agents as a design partner. For the rest, agents write the code to my written specs and bench tests.</p><div><p class="sx-p"><strong>Georgia Tech,</strong> MS in Machine Learning (online), expected 2028.</p><p class="sx-p"><strong>UC Santa Cruz,</strong> BS in computer science, GPA 3.84, 2022.</p></div></div>
+<div class="sx-logos"><img class="sx-lg1" src="assets/logos/cube.svg" alt="My company's cube mark" width="1000" height="1000"><img class="sx-lg2" src="assets/logos/oracle.svg" alt="Oracle" width="231" height="30"><img class="sx-lg3" src="assets/logos/georgia-tech.svg" alt="Georgia Institute of Technology" width="720" height="162"><img class="sx-lg4" src="assets/logos/uc-santa-cruz.svg" alt="UC Santa Cruz" width="250" height="61"></div>
+<h2 class="sx-h2" id="work">Work</h2>
+<div class="sx-list"><div class="sx-item" id="rover"><button type="button" class="sx-row" aria-expanded="false" aria-controls="rover-more"><span><span class="sx-date">September 2026 to now</span><span class="sx-t sx-d">Field rover for <span style="white-space: nowrap;">crawl-space</span> inspection</span><span class="sx-p sx-sub">42.7 m driven on the second visit.</span></span><span><span class="sx-n sx-d">3 houses</span><span class="sx-s sx-nc">on five visits</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="rover-more"><div><div class="sx-body"><div class="sx-s sx-tk">Raspberry Pi 5, ESP32, lidar, stereo depth. Python and C++20.</div><div class="sx-side"><div class="sx-hero"><div class="sx-ct">3D reconstruction of a crawl space</div><div class="sx-s" style="margin-top: 2px;">Built from the rover's recordings under a second house. Shown with the owner's permission.</div><button type="button" class="sx-frame" style="margin-top: 14px;" aria-label="Play or pause the clip"><img loading="lazy" decoding="async" src="assets/media/crawl-space.jpg" alt="A 3D model of a crawl space seen from above, with its joists, walls and a pier."><video src="assets/media/crawl-space.mp4" poster="assets/media/crawl-space.jpg" preload="none" muted loop playsinline></video><span class="sx-pp">Play</span></button></div><div class="sx-pts"><div><div class="sx-pl">The wheels</div><p class="sx-p" style="margin-top: 6px;"><strong>The rover rode up on its unpowered middle wheels on its first visit</strong> and got 3.6 m in. Took them off, and the next visit drove <span class="sx-m">42.7 m</span>.</p></div><div><div class="sx-pl">Lost-link stop</div><p class="sx-p" style="margin-top: 6px;"><strong>Set a 0.3 s lease on the hold-to-drive link,</strong> so a lost connection stops the rover. Measured <span class="sx-m">0.35 s</span> on the stand with the Wi-Fi switched off.</p></div><div><div class="sx-pl">IMU freeze</div><p class="sx-p" style="margin-top: 6px;"><strong>A hard power cut in the field froze the rover's IMU on every axis.</strong> Added a preflight check that refuses to start when the readings stop changing, and it caught the next freeze before the drive.</p></div></div></div></div></div></div></div>
+<div class="sx-item" id="cpp"><button type="button" class="sx-row" aria-expanded="false" aria-controls="cpp-more"><span><span class="sx-date">October 2026 to now</span><span class="sx-t sx-d">C++ rewrite of the rover's safety path</span><span class="sx-p sx-sub">Lidar decoder and command guard done. Motor driver in progress.</span></span><span><span class="sx-n sx-d sx-m">250x</span><span class="sx-s sx-nc">faster lidar decoder than the Python version</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="cpp-more"><div><div class="sx-body"><div class="sx-s sx-tk">C++20.</div><div class="sx-hero"><div class="sx-seg" role="tablist" aria-label="Animation"><button type="button" role="tab" id="tab-dec" aria-controls="fig-dec" aria-selected="true" class="sx-act">Lidar decoder</button><button type="button" role="tab" id="tab-grd" aria-controls="fig-grd" aria-selected="false" tabindex="-1">Command guard</button></div><div class="sx-figs" style="margin-top: 14px;"><div class="sx-act" role="tabpanel" id="fig-dec" aria-labelledby="tab-dec"><div class="sx-figv sx-figv-w fg-dw" data-w="1120" data-max="1"><div class="root" style="width: 1120px; min-height: 630px; box-sizing: border-box; background: #191D27; border-radius: 20px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; overflow: hidden;">
+
+<div class="dfig p0" role="button" tabindex="0" aria-label="Lidar decoder, step through" data-fig="dec" data-prefix="p" data-every="3400" data-last="7">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 4px;">
+<div class="d" style="font-size: 21px; line-height: 25px; font-weight: 600; letter-spacing: -0.018em;">Lidar decoder</div>
+<div class="c" data-cap>The lidar spins and sends its scan in slices. Each packet carries twelve returns.</div>
+</div>
+<div style="display: flex; align-items: center; gap: 6px; height: 25px;">
+<div class="dot s0"></div><div class="dot s1"></div><div class="dot s2"></div><div class="dot s3"></div><div class="dot s4"></div><div class="dot s5"></div><div class="dot s6"></div><div class="dot s7"></div>
+</div>
+</div>
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 32px;">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px;">
+<div class="disc">
+<div class="lw"></div><div class="lw3"></div>
+<div class="pt ld ld1" style="left: 90.7px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 95.1px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 99.6px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 104.3px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 109.2px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 114.5px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 120.4px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 126.9px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 134.3px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 143.1px; top: 38.5px;"></div>
+<div class="pt ld ld1" style="left: 144.5px; top: 45.5px;"></div>
+<div class="pt ld ld1" style="left: 144.5px; top: 52.8px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 59.3px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 65.3px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 70.8px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 76.1px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 81.1px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 86.1px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 90.9px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 95.9px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 100.9px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 106.2px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 111.7px;"></div>
+<div class="pt ld ld2" style="left: 144.5px; top: 117.7px;"></div>
+<div class="pt ld ld3" style="left: 144.5px; top: 124.2px;"></div>
+<div class="pt ld ld3" style="left: 144.5px; top: 131.5px;"></div>
+<div class="pt ld ld3" style="left: 144.5px; top: 139.8px;"></div>
+<div class="pt ld ld3" style="left: 138.0px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 129.9px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 122.9px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 116.6px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 110.9px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 105.5px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 100.5px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 95.6px; top: 142.5px;"></div>
+<div class="pt ld ld3" style="left: 90.9px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 86.1px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 81.4px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 76.5px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 71.5px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 66.1px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 60.4px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 54.1px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 47.1px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 39.0px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 29.6px; top: 142.5px;"></div>
+<div class="pt ld ld4" style="left: 26.5px; top: 136.1px;"></div>
+<div class="pt ld ld4" style="left: 26.5px; top: 128.0px;"></div>
+<div class="pt ld ld5" style="left: 26.5px; top: 120.8px;"></div>
+<div class="pt ld ld5" style="left: 26.5px; top: 114.2px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 96.1px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 93.8px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 91.7px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 89.5px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 87.5px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 85.3px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 83.2px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 80.9px;"></div>
+<div class="pt ld ld5" style="left: 64.5px; top: 78.6px;"></div>
+<div class="pt ld ld5" style="left: 26.5px; top: 56.2px;"></div>
+<div class="pt ld ld6" style="left: 26.5px; top: 49.0px;"></div>
+<div class="pt ld ld6" style="left: 26.5px; top: 40.9px;"></div>
+<div class="pt ld ld6" style="left: 33.9px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 42.7px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 50.1px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 56.6px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 62.5px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 67.8px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 72.7px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 77.4px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 81.9px; top: 38.5px;"></div>
+<div class="pt ld ld6" style="left: 86.3px; top: 38.5px;"></div>
+<div class="hub"></div>
+</div>
+<div class="c">Lidar scan, not to scale</div>
+</div>
+<div class="arw a1"><div class="c">47 bytes a packet</div><div class="ln"><div class="pk"></div></div></div>
+<div class="dec">
+<div style="font-size: 14px; line-height: 20px; font-weight: 600;">Decoder</div>
+<div class="k k1"><div class="kd"></div>Header 0x54</div>
+<div class="k k2"><div class="kd"></div>Length 0x2C</div>
+<div class="k k3"><div class="kd"></div>CRC-8</div>
+<div class="res">
+<div class="pl pv">Valid packet</div>
+<div class="pl pv3">Three valid packets</div>
+<div class="pl pr">Rejected</div>
+<div class="pl ps">No header yet</div>
+</div>
+</div>
+<div class="arw a2"><div class="c">twelve returns</div><div class="ln"><div class="pk"></div></div></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 12px;">
+<div class="disc">
+<div class="og"></div>
+<div class="pt od od1" style="left: 90.7px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 95.1px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 99.6px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 104.3px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 109.2px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 114.5px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 120.4px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 126.9px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 134.3px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 143.1px; top: 38.5px;"></div>
+<div class="pt od od1" style="left: 144.5px; top: 45.5px;"></div>
+<div class="pt od od1" style="left: 144.5px; top: 52.8px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 59.3px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 65.3px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 70.8px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 76.1px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 81.1px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 86.1px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 90.9px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 95.9px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 100.9px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 106.2px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 111.7px;"></div>
+<div class="pt od od2" style="left: 144.5px; top: 117.7px;"></div>
+<div class="pt od od3" style="left: 144.5px; top: 124.2px;"></div>
+<div class="pt od od3" style="left: 144.5px; top: 131.5px;"></div>
+<div class="pt od od3" style="left: 144.5px; top: 139.8px;"></div>
+<div class="pt od od3" style="left: 138.0px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 129.9px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 122.9px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 116.6px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 110.9px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 105.5px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 100.5px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 95.6px; top: 142.5px;"></div>
+<div class="pt od od3" style="left: 90.9px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 86.1px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 81.4px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 76.5px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 71.5px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 66.1px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 60.4px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 54.1px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 47.1px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 39.0px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 29.6px; top: 142.5px;"></div>
+<div class="pt od od4" style="left: 26.5px; top: 136.1px;"></div>
+<div class="pt od od4" style="left: 26.5px; top: 128.0px;"></div>
+<div class="pt od od5" style="left: 26.5px; top: 120.8px;"></div>
+<div class="pt od od5" style="left: 26.5px; top: 114.2px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 96.1px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 93.8px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 91.7px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 89.5px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 87.5px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 85.3px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 83.2px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 80.9px;"></div>
+<div class="pt od od5" style="left: 64.5px; top: 78.6px;"></div>
+<div class="pt od od5" style="left: 26.5px; top: 56.2px;"></div>
+<div class="pt od od6" style="left: 26.5px; top: 49.0px;"></div>
+<div class="pt od od6" style="left: 26.5px; top: 40.9px;"></div>
+<div class="pt od od6" style="left: 33.9px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 42.7px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 50.1px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 56.6px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 62.5px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 67.8px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 72.7px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 77.4px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 81.9px; top: 38.5px;"></div>
+<div class="pt od od6" style="left: 86.3px; top: 38.5px;"></div>
+<div class="ogl">no data</div>
+<div class="hub"></div>
+</div>
+<div class="c">Points out</div>
+</div>
+</div>
+
+<div class="stream">
+<div class="sr ra"><div class="row">
+<div class="ga f hd w44"><div class="cw"><div class="cs"><div class="x">54</div></div><div class="br"></div></div><div class="lb"><b>header</b><span>1 byte</span></div></div>
+<div class="ga f hd w44"><div class="cw"><div class="cs"><div class="x">2C</div></div><div class="br"></div></div><div class="lb"><b>length</b><span>1 byte</span></div></div>
+<div class="ga f w44"><div class="cw"><div class="cs"><div class="x"></div><div class="x"></div></div><div class="br"></div></div><div class="lb"><b>speed</b><span>2 bytes</span></div></div>
+<div class="ga f w66"><div class="cw"><div class="cs"><div class="x"></div><div class="x"></div></div><div class="br"></div></div><div class="lb"><b>start angle</b><span>2 bytes</span></div></div>
+<div class="ga f rt"><div class="cw"><div class="cs"><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div></div><div class="br"></div></div><div class="lb"><b>twelve returns of distance and confidence</b><span>36 bytes</span></div></div>
+<div class="ga f w60"><div class="cw"><div class="cs"><div class="x"></div><div class="x"></div></div><div class="br"></div></div><div class="lb"><b>end angle</b><span>2 bytes</span></div></div>
+<div class="ga f w66"><div class="cw"><div class="cs"><div class="x"></div><div class="x"></div></div><div class="br"></div></div><div class="lb"><b>time stamp</b><span>2 bytes</span></div></div>
+<div class="ga f crc w44"><div class="cw"><div class="cs"><div class="x"></div></div><div class="br"></div></div><div class="lb"><b>CRC-8</b><span>1 byte</span></div></div>
+</div></div>
+<div class="sr rb"><div class="row">
+<div class="g nz"><div class="x">3A</div><div class="x">91</div><div class="x">0F</div><div class="x">C7</div><div class="x">E2</div><div class="x">08</div><div class="x">B5</div><div class="car"></div><div class="al" style="left: 55px;">not a header</div></div>
+<div class="g f hd"><div class="x">54</div></div>
+<div class="g f hd"><div class="x">2C</div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f rt"><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f crc"><div class="x"></div></div>
+</div></div>
+<div class="sr rc"><div class="row">
+<div class="g f hd"><div class="x">54</div></div>
+<div class="g f hd"><div class="x">2C</div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f rt"><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x bad"></div><div class="x bad"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="x"></div><div class="al" style="left: 239px;">damaged</div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f"><div class="x"></div><div class="x"></div></div>
+<div class="g f crc"><div class="x">×</div><div class="al">does not match</div></div>
+</div></div>
+<div class="sr rd"><div style="display: flex; justify-content: center; gap: 20px;"><div class="m m1"><div class="mh"></div><div class="mc"></div><div class="mk">valid</div></div><div class="m m2"><div class="mh"></div><div class="mc"></div><div class="mk">valid</div></div><div class="m m3"><div class="mh"></div><div class="mc"></div><div class="mk">valid</div></div></div></div>
+</div>
+
+<div style="border-top: 1px solid #2A2F3B; margin-top: 20px; padding-top: 24px; display: flex; flex-direction: column; gap: 10px;">
+<div class="c">On a recorded drive of 183,068 packets</div>
+<div style="display: flex; align-items: center; gap: 12px;">
+<div class="c" style="width: 56px; color: #F2F4F8; font-weight: 600;">C++</div>
+<div style="width: 3px; height: 8px; border-radius: 4px; background: #8AB4FF;"></div>
+<div style="font-size: 14px; line-height: 20px; font-weight: 600; color: #8AB4FF;">12 ms</div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px;">
+<div class="c" style="width: 56px; color: #F2F4F8; font-weight: 600;">Python</div>
+<div style="width: 803px; height: 8px; border-radius: 4px; background: #566076;"></div>
+<div style="font-size: 14px; line-height: 20px; font-weight: 600;">3,214 ms</div>
+</div>
+</div>
+
+</div>
+
+</div><p class="sx-live" aria-live="polite"></p></div><div class="sx-figv sx-figv-n fg-dn" data-w="350" data-max="1.5"><div class="pfr" style="width: 350px; min-height: 567px; box-sizing: border-box; background: #191D27; border-radius: 16px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; overflow: hidden;">
+
+<div class="pfig p0" role="button" tabindex="0" aria-label="Lidar decoder, step through" data-fig="dec" data-prefix="p" data-every="3400" data-last="7">
+
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+<div style="font-size: 19px; line-height: 24px; font-weight: 600; letter-spacing: -0.016em; font-variation-settings: 'opsz' 32;">Lidar decoder</div>
+<div style="display: flex; align-items: center; gap: 5px;">
+<div class="dot s0"></div><div class="dot s1"></div><div class="dot s2"></div><div class="dot s3"></div><div class="dot s4"></div><div class="dot s5"></div><div class="dot s6"></div><div class="dot s7"></div>
+</div>
+</div>
+<div class="fc" style="min-height: 54px; margin-top: 6px;" data-cap>The lidar spins and sends its scan in slices. Each packet carries twelve returns.</div>
+
+<div style="display: flex; align-items: center; margin-top: 14px;">
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+<div class="disc">
+<div class="lw"></div><div class="lw3"></div>
+<div class="pt ld ld1" style="left: 55.1px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 57.8px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 60.5px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 63.4px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 66.4px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 69.7px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 73.2px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 77.2px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 81.7px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 87.1px; top: 23.2px;"></div>
+<div class="pt ld ld1" style="left: 88.0px; top: 27.5px;"></div>
+<div class="pt ld ld1" style="left: 88.0px; top: 31.9px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 35.9px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 39.6px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 43.0px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 46.2px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 49.2px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 52.3px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 55.2px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 58.3px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 61.3px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 64.5px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 67.9px;"></div>
+<div class="pt ld ld2" style="left: 88.0px; top: 71.6px;"></div>
+<div class="pt ld ld3" style="left: 88.0px; top: 75.6px;"></div>
+<div class="pt ld ld3" style="left: 88.0px; top: 80.0px;"></div>
+<div class="pt ld ld3" style="left: 88.0px; top: 85.1px;"></div>
+<div class="pt ld ld3" style="left: 84.0px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 79.1px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 74.8px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 70.9px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 67.4px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 64.2px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 61.1px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 58.1px; top: 86.8px;"></div>
+<div class="pt ld ld3" style="left: 55.2px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 52.3px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 49.4px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 46.4px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 43.3px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 40.1px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 36.6px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 32.7px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 28.4px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 23.5px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 17.7px; top: 86.8px;"></div>
+<div class="pt ld ld4" style="left: 15.9px; top: 82.8px;"></div>
+<div class="pt ld ld4" style="left: 15.9px; top: 77.9px;"></div>
+<div class="pt ld ld5" style="left: 15.9px; top: 73.5px;"></div>
+<div class="pt ld ld5" style="left: 15.9px; top: 69.4px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 58.4px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 57.0px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 55.7px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 54.4px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 53.1px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 51.8px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 50.5px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 49.1px;"></div>
+<div class="pt ld ld5" style="left: 39.1px; top: 47.7px;"></div>
+<div class="pt ld ld5" style="left: 15.9px; top: 34.0px;"></div>
+<div class="pt ld ld6" style="left: 15.9px; top: 29.6px;"></div>
+<div class="pt ld ld6" style="left: 15.9px; top: 24.7px;"></div>
+<div class="pt ld ld6" style="left: 20.4px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 25.8px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 30.3px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 34.3px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 37.8px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 41.1px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 44.1px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 47.0px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 49.7px; top: 23.2px;"></div>
+<div class="pt ld ld6" style="left: 52.4px; top: 23.2px;"></div>
+<div class="hub"></div>
+</div>
+<div class="fc" style="font-size: 12px; line-height: 16px;">Scan, not to scale</div>
+</div>
+<div class="ln"><div class="pk"></div></div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 8px;">
+<div class="disc">
+<div class="og"></div>
+<div class="pt od od1" style="left: 55.1px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 57.8px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 60.5px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 63.4px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 66.4px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 69.7px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 73.2px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 77.2px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 81.7px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 87.1px; top: 23.2px;"></div>
+<div class="pt od od1" style="left: 88.0px; top: 27.5px;"></div>
+<div class="pt od od1" style="left: 88.0px; top: 31.9px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 35.9px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 39.6px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 43.0px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 46.2px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 49.2px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 52.3px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 55.2px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 58.3px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 61.3px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 64.5px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 67.9px;"></div>
+<div class="pt od od2" style="left: 88.0px; top: 71.6px;"></div>
+<div class="pt od od3" style="left: 88.0px; top: 75.6px;"></div>
+<div class="pt od od3" style="left: 88.0px; top: 80.0px;"></div>
+<div class="pt od od3" style="left: 88.0px; top: 85.1px;"></div>
+<div class="pt od od3" style="left: 84.0px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 79.1px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 74.8px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 70.9px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 67.4px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 64.2px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 61.1px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 58.1px; top: 86.8px;"></div>
+<div class="pt od od3" style="left: 55.2px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 52.3px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 49.4px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 46.4px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 43.3px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 40.1px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 36.6px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 32.7px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 28.4px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 23.5px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 17.7px; top: 86.8px;"></div>
+<div class="pt od od4" style="left: 15.9px; top: 82.8px;"></div>
+<div class="pt od od4" style="left: 15.9px; top: 77.9px;"></div>
+<div class="pt od od5" style="left: 15.9px; top: 73.5px;"></div>
+<div class="pt od od5" style="left: 15.9px; top: 69.4px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 58.4px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 57.0px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 55.7px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 54.4px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 53.1px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 51.8px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 50.5px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 49.1px;"></div>
+<div class="pt od od5" style="left: 39.1px; top: 47.7px;"></div>
+<div class="pt od od5" style="left: 15.9px; top: 34.0px;"></div>
+<div class="pt od od6" style="left: 15.9px; top: 29.6px;"></div>
+<div class="pt od od6" style="left: 15.9px; top: 24.7px;"></div>
+<div class="pt od od6" style="left: 20.4px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 25.8px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 30.3px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 34.3px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 37.8px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 41.1px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 44.1px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 47.0px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 49.7px; top: 23.2px;"></div>
+<div class="pt od od6" style="left: 52.4px; top: 23.2px;"></div>
+<div class="hub"></div>
+</div>
+<div class="fc" style="font-size: 12px; line-height: 16px;">Points out</div>
+</div>
+</div>
+
+<div class="stream">
+<div class="sr ra"><div class="row"><div class="st hd" style="width: 4px;"></div><div class="st hd" style="width: 4px;"></div><div class="st " style="width: 9px;"></div><div class="st " style="width: 9px;"></div><div class="st rt" style="width: 179px;"></div><div class="st " style="width: 9px;"></div><div class="st " style="width: 9px;"></div><div class="st crc" style="width: 4px;"></div></div>
+<div class="lg"><div class="lgl"><b>header</b><span>2 bytes</span></div><div class="lgc"><b>twelve returns</b><span>36 bytes</span></div><div class="lgr"><b>CRC-8</b><span>1 byte</span></div></div>
+<div class="fc lg2">plus speed, two angles and a time stamp, 2 bytes each</div></div>
+<div class="sr rb"><div class="row" style="gap: 6px;"><div class="nz"><div class="nx"></div><div class="nx"></div><div class="nx"></div><div class="nx"></div><div class="nx"></div><div class="nx"></div><div class="nx"></div><div class="car"></div></div><div class="st pk2" style="width: 234px;"><div class="oh"></div><div class="oc"></div></div></div>
+<div class="nl">not a header</div></div>
+<div class="sr rc"><div class="row"><div class="st pk2" style="width: 234px;"><div class="oh"></div><div class="ob"></div><div class="oc"></div></div></div>
+<div class="lg"><div class="lgl" style="left: 122px;"><span>damaged</span></div><div class="lgr" style="right: 38px;"><b>CRC-8</b><span>does not match</span></div></div></div>
+<div class="sr rd"><div class="mr m1"><div class="st pk2" style="width: 234px;"><div class="oh"></div><div class="oc"></div></div><div class="mk">valid</div></div><div class="mr m2"><div class="st pk2" style="width: 234px;"><div class="oh"></div><div class="oc"></div></div><div class="mk">valid</div></div><div class="mr m3"><div class="st pk2" style="width: 234px;"><div class="oh"></div><div class="oc"></div></div><div class="mk">valid</div></div></div>
+</div>
+
+<div class="dec">
+<div style="display: flex; align-items: center; justify-content: center; gap: 16px;">
+<div class="k k1"><div class="kd"></div>Header 0x54</div>
+<div class="k k2"><div class="kd"></div>Length 0x2C</div>
+<div class="k k3"><div class="kd"></div>CRC-8</div>
+</div>
+<div class="res">
+<div class="pl pw">Decoder</div>
+<div class="pl pv">Valid packet</div>
+<div class="pl pv3">Three valid packets</div>
+<div class="pl pr">Rejected</div>
+<div class="pl ps">No header yet</div>
+</div>
+</div>
+
+<div style="border-top: 1px solid #2A2F3B; margin-top: 16px; padding-top: 14px; display: flex; flex-direction: column; gap: 8px;">
+<div class="fc">On a recorded drive of 183,068 packets</div>
+<div style="display: flex; align-items: center; gap: 8px;">
+<div class="fc" style="width: 46px; color: #F2F4F8; font-weight: 600;">C++</div>
+<div style="width: 1px; height: 8px; background: #8AB4FF;"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 600; color: #8AB4FF;">12 ms</div>
+</div>
+<div style="display: flex; align-items: center; gap: 8px;">
+<div class="fc" style="width: 46px; color: #F2F4F8; font-weight: 600;">Python</div>
+<div style="width: 182px; height: 8px; border-radius: 4px; background: #566076;"></div>
+<div style="font-size: 13px; line-height: 18px; font-weight: 600;">3,214 ms</div>
+</div>
+</div>
+
+</div>
+
+</div><p class="sx-live" aria-live="polite"></p></div></div><div role="tabpanel" id="fig-grd" aria-labelledby="tab-grd"><div class="sx-figv sx-figv-w fg-gw" data-w="1120" data-max="1"><div class="root" style="width: 1120px; min-height: 566px; box-sizing: border-box; background: #191D27; border-radius: 20px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; overflow: hidden;">
+
+<div class="gfig gp0" role="button" tabindex="0" aria-label="Command guard, step through" data-fig="grd" data-prefix="gp" data-every="4200" data-last="4">
+
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 24px;">
+<div style="display: flex; flex-direction: column; gap: 4px;">
+<div class="d" style="font-size: 21px; line-height: 25px; font-weight: 600; letter-spacing: -0.018em;">Command guard</div>
+<div class="c gx-cap" data-cap>The operator holds a button to drive. The page sends a drive command every 50 ms, and the guard on the rover decides what reaches the wheels.</div>
+</div>
+<div style="display: flex; align-items: center; gap: 6px; height: 25px;">
+<div class="gx-dot gx-s0"></div><div class="gx-dot gx-s1"></div><div class="gx-dot gx-s2"></div><div class="gx-dot gx-s3"></div><div class="gx-dot gx-s4"></div><div class="gx-dot gx-s5"></div><div class="gx-dot gx-s6"></div><div class="gx-dot gx-s7"></div>
+</div>
+</div>
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin-top: 24px;">
+
+<div class="gx-box" style="width: 250px;">
+<div class="gx-bt">Operator's page</div>
+<div style="display: flex; align-items: center; justify-content: space-between; margin-top: 16px;">
+<div style="display: flex; flex-direction: column; gap: 8px; align-items: flex-start;">
+<div class="gx-hold">Hold to drive</div>
+<div class="gx-tag"><span class="gx-t1">held, press 1</span><span class="gx-t2">held, press 2</span></div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: center; gap: 6px;">
+<div class="gx-st"><div class="gx-sd"></div></div>
+<div class="gx-tag">stick</div>
+</div>
+</div>
+</div>
+
+<div class="gx-arw gx-a1" style="width: 160px;">
+<div class="gx-al"><div class="c gx-w1">over Wi-Fi</div><div class="c gx-w2">Wi-Fi lost</div></div>
+<div class="gx-ln" style="width: 132px;"><div class="gx-pk"></div></div>
+</div>
+
+<div class="gx-box" style="width: 300px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;">
+<div class="gx-bt">Guard, on the rover</div>
+<div class="gx-tag">checks every 25 ms</div>
+</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 16px;">
+<div class="c">Lease</div>
+<div style="font-size: 14px; line-height: 20px; font-weight: 600; color: #8AB4FF;">0.3 s</div>
+</div>
+<div class="gx-mt" style="margin-top: 6px;"><div class="gx-mf"></div></div>
+<div class="gx-res">
+<div class="gx-pl gx-pg gx-pd">Driving</div>
+<div class="gx-pl gx-po gx-pw">No command</div>
+<div class="gx-pl gx-po gx-pz">Lease lapsed, stopped</div>
+<div class="gx-pl gx-po gx-pe">Refused, press ended</div>
+<div class="gx-pl gx-po gx-pc">Refused, stick not centred</div>
+<div class="gx-pl gx-pg gx-pa">Accepted, new press</div>
+<div class="gx-pl gx-po gx-pq">Refused, out of order</div>
+</div>
+</div>
+
+<div class="gx-arw gx-a2" style="width: 140px;">
+<div class="gx-al"><div class="c gx-dr">drive</div><div class="c gx-st2">stop</div></div>
+<div class="gx-ln" style="width: 112px;"><div class="gx-pk"></div></div>
+</div>
+
+<div class="gx-box" style="width: 190px;">
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<div class="gx-bt">Wheels</div>
+<div class="gx-al" style="width: 70px;"><div class="c gx-dr" style="text-align: right;">driving</div><div class="c gx-st2" style="text-align: right;">stopped</div></div>
+</div>
+<div style="display: flex; align-items: center; gap: 14px; margin-top: 16px;">
+<div class="gx-wh"></div><div class="gx-wh"></div>
+</div>
+</div>
+
+</div>
+
+<div class="gx-tl">
+<div class="gx-ll" style="top: 48px;">Commands in</div>
+<div class="gx-ll" style="top: 80px;">Lease</div>
+<div class="gx-ll" style="top: 132px;">Guard out</div>
+<div class="gx-tr">
+<div class="gx-sr gx-ra"><div class="gx-m " style="left: 0px;"></div><div class="gx-m " style="left: 80px;"></div><div class="gx-m gx-h1" style="left: 160px;"></div><div class="gx-m gx-h2" style="left: 240px;"></div><div class="gx-m " style="left: 320px;"></div><div class="gx-m " style="left: 400px;"></div><div class="gx-m " style="left: 480px;"></div><div class="gx-m " style="left: 560px;"></div><div class="gx-m " style="left: 640px;"></div><div class="gx-m " style="left: 720px;"></div><div class="gx-m " style="left: 800px;"></div><div class="gx-m " style="left: 880px;"></div><div class="gx-o gx-on" style="left: 0px;"></div><div class="gx-o gx-or" style="left: 40px;"></div><div class="gx-o gx-on" style="left: 80px;"></div><div class="gx-o gx-or" style="left: 120px;"></div><div class="gx-o gx-on" style="left: 160px;"></div><div class="gx-o gx-or" style="left: 200px;"></div><div class="gx-o gx-on" style="left: 240px;"></div><div class="gx-o gx-or" style="left: 280px;"></div><div class="gx-o gx-on" style="left: 320px;"></div><div class="gx-o gx-or" style="left: 360px;"></div><div class="gx-o gx-on" style="left: 400px;"></div><div class="gx-o gx-or" style="left: 440px;"></div><div class="gx-o gx-on" style="left: 480px;"></div><div class="gx-o gx-or" style="left: 520px;"></div><div class="gx-o gx-on" style="left: 560px;"></div><div class="gx-o gx-or" style="left: 600px;"></div><div class="gx-o gx-on" style="left: 640px;"></div><div class="gx-o gx-or" style="left: 680px;"></div><div class="gx-o gx-on" style="left: 720px;"></div><div class="gx-o gx-or" style="left: 760px;"></div><div class="gx-o gx-on" style="left: 800px;"></div><div class="gx-o gx-or" style="left: 840px;"></div><div class="gx-o gx-on" style="left: 880px;"></div><div class="gx-lb gx-l2" style="left: 160px; top: 56px; width: 480px;"></div><div class="gx-lb gx-l2 gx-l2b" style="left: 240px; top: 68px; width: 480px;"></div><div class="gx-an gx-l2" style="left: 160px; top: 82px;">this command is good for 0.3 s</div><div class="gx-an gx-l2 gx-l2b" style="left: 728px; top: 65px;">the next one renews the lease</div></div>
+<div class="gx-sr gx-rb"><div class="gx-m " style="left: 0px;"></div><div class="gx-m " style="left: 80px;"></div><div class="gx-m " style="left: 160px;"></div><div class="gx-lost" style="left: 184px; width: 524px;">Wi-Fi lost</div><div class="gx-lb gx-lg" style="left: 160px; top: 56px; width: 480px;"></div><div class="gx-an " style="left: 160px; top: 72px;">0.3 s from the last accepted command</div><div class="gx-vl gx-late" style="left: 640px;"></div><div class="gx-an gx-late gx-strong" style="left: 648px; top: 72px;">the lease lapses</div><div class="gx-o gx-on" style="left: 0px;"></div><div class="gx-o gx-or" style="left: 40px;"></div><div class="gx-o gx-on" style="left: 80px;"></div><div class="gx-o gx-or" style="left: 120px;"></div><div class="gx-o gx-on" style="left: 160px;"></div><div class="gx-o gx-or" style="left: 200px;"></div><div class="gx-o gx-or" style="left: 240px;"></div><div class="gx-o gx-or" style="left: 280px;"></div><div class="gx-o gx-or" style="left: 320px;"></div><div class="gx-o gx-or" style="left: 360px;"></div><div class="gx-o gx-or" style="left: 400px;"></div><div class="gx-o gx-or" style="left: 440px;"></div><div class="gx-o gx-or" style="left: 480px;"></div><div class="gx-o gx-or" style="left: 520px;"></div><div class="gx-o gx-or" style="left: 560px;"></div><div class="gx-o gx-or" style="left: 600px;"></div><div class="gx-o gx-ol gx-late" style="left: 640px;"></div><div class="gx-o gx-os gx-late" style="left: 680px;"></div><div class="gx-o gx-os gx-late" style="left: 720px;"></div><div class="gx-o gx-os gx-late" style="left: 760px;"></div><div class="gx-o gx-os gx-late" style="left: 800px;"></div><div class="gx-o gx-os gx-late" style="left: 840px;"></div><div class="gx-o gx-os gx-late" style="left: 880px;"></div><div class="gx-m gx-mx gx-p5" style="left: 720px;">&#215;</div><div class="gx-an gx-p5" style="left: 742px; top: 25px;">refused, this press has ended</div></div>
+<div class="gx-sr gx-rc"><div class="gx-m gx-mx" style="left: 80px;">&#215;</div><div class="gx-an " style="left: 80px; top: 2px;">new press, stick pushed: refused</div><div class="gx-an " style="left: 320px; top: 2px;">stick near centre: accepted</div><div class="gx-m " style="left: 320px;"></div><div class="gx-m " style="left: 400px;"></div><div class="gx-m " style="left: 480px;"></div><div class="gx-m " style="left: 560px;"></div><div class="gx-m " style="left: 640px;"></div><div class="gx-m " style="left: 720px;"></div><div class="gx-m " style="left: 800px;"></div><div class="gx-m " style="left: 880px;"></div><div class="gx-lb gx-lf" style="left: 320px; top: 56px; width: 600px;"></div><div class="gx-o gx-os" style="left: 0px;"></div><div class="gx-o gx-os" style="left: 40px;"></div><div class="gx-o gx-os" style="left: 80px;"></div><div class="gx-o gx-os" style="left: 120px;"></div><div class="gx-o gx-os" style="left: 160px;"></div><div class="gx-o gx-os" style="left: 200px;"></div><div class="gx-o gx-os" style="left: 240px;"></div><div class="gx-o gx-os" style="left: 280px;"></div><div class="gx-o gx-on" style="left: 320px;"></div><div class="gx-o gx-or" style="left: 360px;"></div><div class="gx-o gx-on" style="left: 400px;"></div><div class="gx-o gx-or" style="left: 440px;"></div><div class="gx-o gx-on" style="left: 480px;"></div><div class="gx-o gx-or" style="left: 520px;"></div><div class="gx-o gx-on" style="left: 560px;"></div><div class="gx-o gx-or" style="left: 600px;"></div><div class="gx-o gx-on" style="left: 640px;"></div><div class="gx-o gx-or" style="left: 680px;"></div><div class="gx-o gx-on" style="left: 720px;"></div><div class="gx-o gx-or" style="left: 760px;"></div><div class="gx-o gx-on" style="left: 800px;"></div><div class="gx-o gx-or" style="left: 840px;"></div><div class="gx-o gx-on" style="left: 880px;"></div></div>
+<div class="gx-sr gx-rd"><div class="gx-m gx-mn" style="left: 0px;">1</div><div class="gx-m gx-mn" style="left: 80px;">2</div><div class="gx-m gx-mn" style="left: 160px;">4</div><div class="gx-m gx-mn gx-mx" style="left: 200px;">3</div><div class="gx-m gx-mn" style="left: 240px;">5</div><div class="gx-m gx-mn" style="left: 320px;">6</div><div class="gx-m gx-mn" style="left: 400px;">7</div><div class="gx-m gx-mn" style="left: 480px;">8</div><div class="gx-m gx-mn" style="left: 560px;">9</div><div class="gx-m gx-mn" style="left: 640px;">10</div><div class="gx-m gx-mn" style="left: 720px;">11</div><div class="gx-m gx-mn" style="left: 800px;">12</div><div class="gx-m gx-mn" style="left: 880px;">13</div><div class="gx-an " style="left: 200px; top: 2px;">3 arrives after 4: refused</div><div class="gx-lb gx-lf" style="left: 0px; top: 56px; width: 920px;"></div><div class="gx-o gx-on" style="left: 0px;"></div><div class="gx-o gx-or" style="left: 40px;"></div><div class="gx-o gx-on" style="left: 80px;"></div><div class="gx-o gx-or" style="left: 120px;"></div><div class="gx-o gx-on" style="left: 160px;"></div><div class="gx-o gx-or" style="left: 200px;"></div><div class="gx-o gx-on" style="left: 240px;"></div><div class="gx-o gx-or" style="left: 280px;"></div><div class="gx-o gx-on" style="left: 320px;"></div><div class="gx-o gx-or" style="left: 360px;"></div><div class="gx-o gx-on" style="left: 400px;"></div><div class="gx-o gx-or" style="left: 440px;"></div><div class="gx-o gx-on" style="left: 480px;"></div><div class="gx-o gx-or" style="left: 520px;"></div><div class="gx-o gx-on" style="left: 560px;"></div><div class="gx-o gx-or" style="left: 600px;"></div><div class="gx-o gx-on" style="left: 640px;"></div><div class="gx-o gx-or" style="left: 680px;"></div><div class="gx-o gx-on" style="left: 720px;"></div><div class="gx-o gx-or" style="left: 760px;"></div><div class="gx-o gx-on" style="left: 800px;"></div><div class="gx-o gx-or" style="left: 840px;"></div><div class="gx-o gx-on" style="left: 880px;"></div></div>
+</div>
+<div class="gx-ax" style="left: 110px;">0</div><div class="gx-ax" style="left: 270px;">100 ms</div><div class="gx-ax" style="left: 430px;">200 ms</div><div class="gx-ax" style="left: 590px;">300 ms</div><div class="gx-ax" style="left: 750px;">400 ms</div><div class="gx-ax" style="left: 910px;">500 ms</div>
+</div>
+
+<div class="gx-lgd">
+<div><i class="gx-sw" style="background: #F2F4F8;"></i>new command</div>
+<div><i class="gx-sw" style="background: #566076;"></i>repeat of the last one</div>
+<div><i class="gx-sw" style="box-shadow: inset 0 0 0 1.5px #566076;"></i>stop</div>
+<div style="margin-left: auto; color: #7D8698;">One box is one check, 25 ms apart</div>
+</div>
+
+</div>
+
+</div><p class="sx-live" aria-live="polite"></p></div><div class="sx-figv sx-figv-n fg-gn" data-w="350" data-max="1.5"><div class="gqr" style="width: 350px; min-height: 489px; box-sizing: border-box; background: #191D27; border-radius: 16px; font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; overflow: hidden;">
+
+<div class="gqfig gq0" role="button" tabindex="0" aria-label="Command guard, step through" data-fig="grd" data-prefix="gq" data-every="4200" data-last="4">
+
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+<div style="font-size: 19px; line-height: 24px; font-weight: 600; letter-spacing: -0.016em; font-variation-settings: 'opsz' 32;">Command guard</div>
+<div style="display: flex; align-items: center; gap: 5px;">
+<div class="gq-dot gq-s0"></div><div class="gq-dot gq-s1"></div><div class="gq-dot gq-s2"></div><div class="gq-dot gq-s3"></div><div class="gq-dot gq-s4"></div><div class="gq-dot gq-s5"></div><div class="gq-dot gq-s6"></div><div class="gq-dot gq-s7"></div>
+</div>
+</div>
+<div class="gq-c" style="min-height: 72px; margin-top: 6px;" data-cap>The operator holds a button to drive. The page sends a drive command every 50 ms, and the guard on the rover decides what reaches the wheels.</div>
+
+<div style="display: flex; align-items: center; margin-top: 14px;">
+<div class="gq-box" style="width: 84px; gap: 6px;">
+<div class="gq-bt">Page</div>
+<div class="gq-st"><div class="gq-sd"></div></div>
+<div class="gq-tag"><span class="gq-t1">press 1</span><span class="gq-t2">press 2</span></div>
+</div>
+<div class="gq-ln gq-a1"></div>
+<div class="gq-box" style="width: 112px; gap: 6px; align-items: stretch;">
+<div class="gq-bt" style="text-align: center;">Guard</div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; margin-top: 4px;">
+<div class="gq-tag" style="color: #A3ABBA;">Lease</div>
+<div style="font-size: 12px; line-height: 16px; font-weight: 600; color: #8AB4FF;">0.3 s</div>
+</div>
+<div class="gq-mt"><div class="gq-mf"></div></div>
+<div class="gq-tag" style="text-align: center; margin-top: 4px;">every 25 ms</div>
+</div>
+<div class="gq-ln"></div>
+<div class="gq-box" style="width: 70px; gap: 6px;">
+<div class="gq-bt">Wheels</div>
+<div class="gq-wh" style="margin: 2px 0;"></div>
+<div class="gq-sw2"><div class="gq-tag gq-dr">driving</div><div class="gq-tag gq-st2">stopped</div></div>
+</div>
+</div>
+
+<div class="gq-res">
+<div class="gq-pl gq-pg gq-pd">Driving</div>
+<div class="gq-pl gq-po gq-pw">Wi-Fi lost, no command</div>
+<div class="gq-pl gq-po gq-pz">Lease lapsed, stopped</div>
+<div class="gq-pl gq-po gq-pe">Refused, press ended</div>
+<div class="gq-pl gq-po gq-pc">Refused, stick not centred</div>
+<div class="gq-pl gq-pg gq-pa">Accepted, new press</div>
+<div class="gq-pl gq-po gq-pq">Refused, out of order</div>
+</div>
+
+<div class="gq-tl">
+<div class="gq-ll" style="top: 14px;">Commands in</div>
+<div class="gq-ll" style="top: 58px;">Lease</div>
+<div class="gq-ll" style="top: 100px;">Guard out</div>
+<div class="gq-tr">
+<div class="gq-sr gq-ra"><div class="gq-m " style="left: 0px;"></div><div class="gq-m " style="left: 25px;"></div><div class="gq-m gq-h" style="left: 50px;"></div><div class="gq-m gq-h" style="left: 75px;"></div><div class="gq-m " style="left: 100px;"></div><div class="gq-m " style="left: 125px;"></div><div class="gq-m " style="left: 150px;"></div><div class="gq-m " style="left: 175px;"></div><div class="gq-m " style="left: 200px;"></div><div class="gq-m " style="left: 225px;"></div><div class="gq-m " style="left: 250px;"></div><div class="gq-m " style="left: 275px;"></div><div class="gq-o gq-on" style="left: 0px;"></div><div class="gq-o gq-or" style="left: 12.5px;"></div><div class="gq-o gq-on" style="left: 25px;"></div><div class="gq-o gq-or" style="left: 37.5px;"></div><div class="gq-o gq-on" style="left: 50px;"></div><div class="gq-o gq-or" style="left: 62.5px;"></div><div class="gq-o gq-on" style="left: 75px;"></div><div class="gq-o gq-or" style="left: 87.5px;"></div><div class="gq-o gq-on" style="left: 100px;"></div><div class="gq-o gq-or" style="left: 112.5px;"></div><div class="gq-o gq-on" style="left: 125px;"></div><div class="gq-o gq-or" style="left: 137.5px;"></div><div class="gq-o gq-on" style="left: 150px;"></div><div class="gq-o gq-or" style="left: 162.5px;"></div><div class="gq-o gq-on" style="left: 175px;"></div><div class="gq-o gq-or" style="left: 187.5px;"></div><div class="gq-o gq-on" style="left: 200px;"></div><div class="gq-o gq-or" style="left: 212.5px;"></div><div class="gq-o gq-on" style="left: 225px;"></div><div class="gq-o gq-or" style="left: 237.5px;"></div><div class="gq-o gq-on" style="left: 250px;"></div><div class="gq-o gq-or" style="left: 262.5px;"></div><div class="gq-o gq-on" style="left: 275px;"></div><div class="gq-lb gq-l2" style="left: 50px; top: 62px; width: 150px;"></div><div class="gq-lb gq-l2 gq-l2b" style="left: 75px; top: 72px; width: 150px;"></div><div class="gq-an gq-l2 gq-strong" style="left: 206px; top: 58px;">0.3 s</div><div class="gq-an gq-l2 gq-l2b" style="left: 231px; top: 68px;">renewed</div></div>
+<div class="gq-sr gq-rb"><div class="gq-m " style="left: 0px;"></div><div class="gq-m " style="left: 25px;"></div><div class="gq-m " style="left: 50px;"></div><div class="gq-lost" style="left: 58px; width: 162px;">Wi-Fi lost</div><div class="gq-lb gq-lg" style="left: 50px; top: 62px; width: 150px;"></div><div class="gq-vl gq-late" style="left: 200px;"></div><div class="gq-an gq-late gq-strong" style="left: 205px; top: 59px;">lapses</div><div class="gq-o gq-on" style="left: 0px;"></div><div class="gq-o gq-or" style="left: 12.5px;"></div><div class="gq-o gq-on" style="left: 25px;"></div><div class="gq-o gq-or" style="left: 37.5px;"></div><div class="gq-o gq-on" style="left: 50px;"></div><div class="gq-o gq-or" style="left: 62.5px;"></div><div class="gq-o gq-or" style="left: 75px;"></div><div class="gq-o gq-or" style="left: 87.5px;"></div><div class="gq-o gq-or" style="left: 100px;"></div><div class="gq-o gq-or" style="left: 112.5px;"></div><div class="gq-o gq-or" style="left: 125px;"></div><div class="gq-o gq-or" style="left: 137.5px;"></div><div class="gq-o gq-or" style="left: 150px;"></div><div class="gq-o gq-or" style="left: 162.5px;"></div><div class="gq-o gq-or" style="left: 175px;"></div><div class="gq-o gq-or" style="left: 187.5px;"></div><div class="gq-o gq-ol gq-late" style="left: 200px;"></div><div class="gq-o gq-os gq-late" style="left: 212.5px;"></div><div class="gq-o gq-os gq-late" style="left: 225px;"></div><div class="gq-o gq-os gq-late" style="left: 237.5px;"></div><div class="gq-o gq-os gq-late" style="left: 250px;"></div><div class="gq-o gq-os gq-late" style="left: 262.5px;"></div><div class="gq-o gq-os gq-late" style="left: 275px;"></div><div class="gq-m gq-mx gq-p5" style="left: 225px;">&#215;</div><div class="gq-an gq-p5" style="left: 238px; top: 20px;">refused</div></div>
+<div class="gq-sr gq-rc"><div class="gq-m gq-mx" style="left: 25px;">&#215;</div><div class="gq-an " style="left: 38px; top: 20px;">refused</div><div class="gq-m " style="left: 100px;"></div><div class="gq-m " style="left: 125px;"></div><div class="gq-m " style="left: 150px;"></div><div class="gq-m " style="left: 175px;"></div><div class="gq-m " style="left: 200px;"></div><div class="gq-m " style="left: 225px;"></div><div class="gq-m " style="left: 250px;"></div><div class="gq-m " style="left: 275px;"></div><div class="gq-lb gq-lf" style="left: 100px; top: 62px; width: 186px;"></div><div class="gq-o gq-os" style="left: 0px;"></div><div class="gq-o gq-os" style="left: 12.5px;"></div><div class="gq-o gq-os" style="left: 25px;"></div><div class="gq-o gq-os" style="left: 37.5px;"></div><div class="gq-o gq-os" style="left: 50px;"></div><div class="gq-o gq-os" style="left: 62.5px;"></div><div class="gq-o gq-os" style="left: 75px;"></div><div class="gq-o gq-os" style="left: 87.5px;"></div><div class="gq-o gq-on" style="left: 100px;"></div><div class="gq-o gq-or" style="left: 112.5px;"></div><div class="gq-o gq-on" style="left: 125px;"></div><div class="gq-o gq-or" style="left: 137.5px;"></div><div class="gq-o gq-on" style="left: 150px;"></div><div class="gq-o gq-or" style="left: 162.5px;"></div><div class="gq-o gq-on" style="left: 175px;"></div><div class="gq-o gq-or" style="left: 187.5px;"></div><div class="gq-o gq-on" style="left: 200px;"></div><div class="gq-o gq-or" style="left: 212.5px;"></div><div class="gq-o gq-on" style="left: 225px;"></div><div class="gq-o gq-or" style="left: 237.5px;"></div><div class="gq-o gq-on" style="left: 250px;"></div><div class="gq-o gq-or" style="left: 262.5px;"></div><div class="gq-o gq-on" style="left: 275px;"></div></div>
+<div class="gq-sr gq-rd"><div class="gq-m gq-mn" style="left: 0px;">1</div><div class="gq-m gq-mn" style="left: 25px;">2</div><div class="gq-m gq-mn" style="left: 50px;">4</div><div class="gq-m gq-mn gq-mx" style="left: 62.5px;">3</div><div class="gq-m gq-mn" style="left: 75px;">5</div><div class="gq-m gq-mn" style="left: 100px;">6</div><div class="gq-m gq-mn" style="left: 125px;">7</div><div class="gq-m gq-mn" style="left: 150px;">8</div><div class="gq-m gq-mn" style="left: 175px;">9</div><div class="gq-m " style="left: 200px;"></div><div class="gq-m " style="left: 225px;"></div><div class="gq-m " style="left: 250px;"></div><div class="gq-m " style="left: 275px;"></div><div class="gq-lb gq-lf" style="left: 0px; top: 62px; width: 286px;"></div><div class="gq-o gq-on" style="left: 0px;"></div><div class="gq-o gq-or" style="left: 12.5px;"></div><div class="gq-o gq-on" style="left: 25px;"></div><div class="gq-o gq-or" style="left: 37.5px;"></div><div class="gq-o gq-on" style="left: 50px;"></div><div class="gq-o gq-or" style="left: 62.5px;"></div><div class="gq-o gq-on" style="left: 75px;"></div><div class="gq-o gq-or" style="left: 87.5px;"></div><div class="gq-o gq-on" style="left: 100px;"></div><div class="gq-o gq-or" style="left: 112.5px;"></div><div class="gq-o gq-on" style="left: 125px;"></div><div class="gq-o gq-or" style="left: 137.5px;"></div><div class="gq-o gq-on" style="left: 150px;"></div><div class="gq-o gq-or" style="left: 162.5px;"></div><div class="gq-o gq-on" style="left: 175px;"></div><div class="gq-o gq-or" style="left: 187.5px;"></div><div class="gq-o gq-on" style="left: 200px;"></div><div class="gq-o gq-or" style="left: 212.5px;"></div><div class="gq-o gq-on" style="left: 225px;"></div><div class="gq-o gq-or" style="left: 237.5px;"></div><div class="gq-o gq-on" style="left: 250px;"></div><div class="gq-o gq-or" style="left: 262.5px;"></div><div class="gq-o gq-on" style="left: 275px;"></div></div>
+</div>
+<div class="gq-ax" style="left: 0px;">0</div><div class="gq-ax" style="left: 100px;">200 ms</div><div class="gq-ax" style="left: 200px;">400 ms</div>
+</div>
+
+<div class="gq-lgd">
+<div><i class="gq-sw" style="background: #F2F4F8;"></i>new</div>
+<div><i class="gq-sw" style="background: #566076;"></i>repeat</div>
+<div><i class="gq-sw" style="box-shadow: inset 0 0 0 1.5px #566076;"></i>stop</div>
+<div style="margin-left: auto; color: #7D8698;">one box, one check</div>
+</div>
+
+</div>
+
+</div><p class="sx-live" aria-live="polite"></p></div></div></div></div><div class="sx-pts sx-c2"><p class="sx-p"><strong>Rewriting the rover's safety path from Python to C++ for predictable timing.</strong> Finished the lidar decoder (<span class="sx-m">250x</span> faster than the Python version) and the command guard. The motor driver is in progress.</p><p class="sx-p"><strong>47 bytes in one lidar packet,</strong> ending in a CRC-8.</p></div><div class="sx-links"><a class="sx-pill" rel="noopener" href="https://github.com/daniel-carrera/stl19p-decoder">stl19p-decoder ↗</a><a class="sx-pill" rel="noopener" href="https://github.com/daniel-carrera/rover-stack">rover-stack ↗</a></div></div></div></div></div>
+<div class="sx-item" id="arm"><button type="button" class="sx-row" aria-expanded="false" aria-controls="arm-more"><span><span class="sx-date">July to October 2026</span><span class="sx-t sx-d">Imitation learning on an SO-101 arm</span><span class="sx-p sx-sub">Where to place 55 demonstrations, over 108 trials.</span></span><span><span class="sx-n sx-d sx-m">22 of 26</span><span class="sx-s sx-nc">test placements, spread across the workspace. Clustered: 16.</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="arm-more"><div><div class="sx-body"><div class="sx-s sx-tk">LeRobot, ACT, PyTorch.</div><div class="sx-hero"><div class="sx-ct">Placing the cube with the camera overlay</div><div class="sx-s" style="margin-top: 2px;">Three demonstrations being recorded, at twice real speed.</div><button type="button" class="sx-frame sx-fa" style="margin-top: 14px;" aria-label="Play or pause the clip"><img loading="lazy" decoding="async" src="assets/media/arm-overlay.jpg" alt="The table from the front camera with the grid, the basket and the cube, beside a close view of the target with a crosshair."><video src="assets/media/arm-overlay.mp4" poster="assets/media/arm-overlay.jpg" preload="none" muted loop playsinline></video><span class="sx-pp">Play</span></button></div><div class="sx-pts sx-c2"><p class="sx-p"><strong>Assembled and calibrated the leader and follower arms and teleoperated every demonstration,</strong> on two cameras at 30 Hz in a photography light box.</p><p class="sx-p"><strong>Built a recording and evaluation harness with a camera overlay that guides placement to a median 0.7 mm:</strong> 110 demonstrations in 127 minutes, 108 evaluation trials at 1.3 minutes each.</p><p class="sx-p"><strong>The first policy went 19/19 where it was trained and 1/12 where it was not.</strong> Ran a controlled study of where to place 55 demonstrations, 108 trials: spread across the workspace succeeded on 22 of 26 test placements, clustered on 16.</p><p class="sx-p"><strong>Scanned every recording frame by frame before training.</strong> Found 278 torn frames in the first dataset and set aside 31 episodes where a camera changed settings mid-take.</p></div><div class="sx-links"><a class="sx-pill" rel="noopener" href="https://daniel-carrera.github.io/so101-tolerance-radius-study/">Code and trial map ↗</a></div></div></div></div></div>
+<div class="sx-item" id="hackathon"><button type="button" class="sx-row" aria-expanded="false" aria-controls="hackathon-more"><span><span class="sx-date">November 2026</span><span class="sx-t sx-d">MakerMods Physical AI Hackathon</span><span class="sx-p sx-sub">On Dream Labs' Dream-1 World Action Model.</span></span><span><span class="sx-n sx-d">4th of 9</span><span class="sx-s sx-nc">teams</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="hackathon-more"><div><div class="sx-body"><div class="sx-hero"><div class="sx-hg" style="margin-top: 0;"><div class="sx-ht"><button type="button" class="sx-hf" aria-label="Play or pause the clip"><img loading="lazy" decoding="async" src="assets/media/hackathon-cube-stack.jpg" alt="A robot arm above a stack of three foam cubes on a table."><video src="assets/media/hackathon-cube-stack.mp4" poster="assets/media/hackathon-cube-stack.jpg" preload="none" muted loop playsinline></video><span class="sx-pp">Play</span></button><div class="sx-s">Stacking three cubes.</div></div><div class="sx-ht"><button type="button" class="sx-hf" aria-label="Play or pause the clip"><img loading="lazy" decoding="async" src="assets/media/hackathon-cable-unplug.jpg" alt="A robot arm with its gripper on a cable plugged into a power strip."><video src="assets/media/hackathon-cable-unplug.mp4" poster="assets/media/hackathon-cable-unplug.jpg" preload="none" muted loop playsinline></video><span class="sx-pp">Play</span></button><div class="sx-s">A cable-unplug attempt.</div></div><div class="sx-ht"><div class="sx-hf"><img loading="lazy" decoding="async" src="assets/media/hackathon-arms-cubes.jpg" alt="Two robot arms on a table, one holding a foam cube, with more cubes and cylinders in front."></div><div class="sx-s">The two arms and the stacking cubes.</div></div><div class="sx-ht"><div class="sx-hf"><img loading="lazy" decoding="async" src="assets/media/hackathon-daniel-arm.jpg" alt="Daniel leaning over one of the robot arms and holding its wrist, with a VR headset on the table behind it." style="object-position: 50% 0%;"></div><div class="sx-s">Me with one of the arms.</div></div></div></div><div class="sx-pts sx-c2"><p class="sx-p"><strong>Collected the team's 170 training episodes by teleoperation,</strong> with a VR headset and a leader-follower arm.</p><p class="sx-p"><strong>Built a live run dashboard</strong> that scored each prompt strategy by task success across three tasks (unplug cables, stack cubes, basket ping-pong balls) and let me re-prompt a run that was going wrong.</p></div></div></div></div></div>
+<div class="sx-item" id="plant"><button type="button" class="sx-row" aria-expanded="false" aria-controls="plant-more"><span><span class="sx-date">May to June 2026</span><span class="sx-t sx-d">Operations platform for Olympus Precast</span><span class="sx-p sx-sub">A precast concrete plant of about 190 workers.</span></span><span><span class="sx-n sx-d">21</span><span class="sx-s sx-nc">workers and three crew leads in the timesheet pilot</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="plant-more"><div><div class="sx-body"><div class="sx-side"><div class="sx-hero" data-demo><div class="sx-ct">Demo of the operations platform</div><div class="sx-s" style="margin-top: 2px;">A walk through the demo environment. The data is representative and the operator is fictional. No sound.</div><button type="button" class="sx-frame sx-fp" style="margin-top: 14px;" aria-label="Play or pause the clip"><img loading="lazy" decoding="async" src="assets/media/plant-demo.jpg" alt="A dark dashboard screen with a board of deliveries in four columns: planned, on the road, delivered and billed."><video src="assets/media/plant-demo.mp4" poster="assets/media/plant-demo.jpg" preload="none" muted loop playsinline></video><span class="sx-cap sx-cap-off"></span></button><div class="sx-ctl"><button type="button" class="sx-pill" data-pp>Play</button><button type="button" class="sx-pill" data-capbtn aria-pressed="true">Captions on</button></div></div><div><div class="sx-pts"><p class="sx-p"><strong>On a team of two, built the plant's operations tools on site:</strong> phone timesheets, QR piece tracking, an estimate hub and digital bills of lading.</p><p class="sx-p"><strong>Demoed the timesheet app to payroll and the general manager,</strong> and agreed to run the pilot beside paper.</p><p class="sx-p"><strong>I took the requirements in the customer's terms:</strong> a Spanish interface, and entry that works with greasy hands.</p><p class="sx-p"><strong>Ran the timesheet pilot with three crew leads and 21 workers</strong> and shipped changes from their weekly feedback.</p></div><div class="sx-s sx-fact">3 crew leads, each onboarded in person.</div><div class="sx-links"><a class="sx-pill" rel="noopener" href="https://drive.google.com/file/d/1Wzrd0NWu4PSnA0QMjVzAWdXYSFnwjQo0/view?usp=sharing">Demo video (redacted) ↗</a></div></div></div></div></div></div></div>
+<div class="sx-item" id="oracle"><button type="button" class="sx-row" aria-expanded="false" aria-controls="oracle-more"><span><span class="sx-date">June 2023 to December 2025</span><span class="sx-t sx-d">Oracle, Generative AI for Siebel CRM</span><span class="sx-p sx-sub">Software Engineer. Python, OpenSearch, LangGraph, MCP.</span></span><span><span class="sx-n sx-d sx-m">97%</span><span class="sx-s sx-nc">top-10 hit rate on our tuning set, raised from 80%</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="oracle-more"><div><div class="sx-body"><div class="sx-pts sx-c3"><p class="sx-p"><strong>Owned the Python retrieval pipeline on a team of three:</strong> OpenSearch hybrid search with reranking over 100k+ documents and a 2,000-question evaluation harness.</p><p class="sx-p"><strong>Raised the top-10 hit rate from 80% to 97% on our tuning set</strong> by varying embedding models, hybrid-search parameters, chunking, markdown formatting and LLM-written summaries.</p><p class="sx-p"><strong>Led the design of a multi-agent harness for Siebel development</strong> and cut tokens per task from about 400k to as low as 30k with tools that let agents inspect the repository.</p></div></div></div></div></div><h2 class="sx-lab">Earlier</h2>
+<div class="sx-item" id="internships"><button type="button" class="sx-row sx-er" aria-expanded="false" aria-controls="internships-more"><span><span class="sx-t sx-d">Internships</span><span class="sx-s">March 2020 to September 2022<span class="sx-w">. Two at Oracle, one at Kart to Kitchen.</span></span></span><span><span class="sx-en sx-d">3</span><span class="sx-s sx-nc">before the full-time role</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="internships-more"><div><div class="sx-body"><div class="sx-grp"><div class="sx-g"><div class="sx-ct">Oracle, Enterprise Applications</div><div class="sx-s" style="margin-top: 2px;">Software Engineer Intern</div><div class="sx-s sx-k3">June to September 2022</div><p class="sx-p" style="margin-top: 12px;">Backend services for Oracle Applications: migrated Spring Boot microservices to Helidon and raised test coverage by 38%.</p><div class="sx-s sx-tech">Java, Spring Boot, Helidon.</div></div><div class="sx-g"><div class="sx-ct">Oracle, Private Cloud Appliance</div><div class="sx-s" style="margin-top: 2px;">Software Engineer Intern</div><div class="sx-s sx-k3">June to September 2021</div><p class="sx-p" style="margin-top: 12px;">Health monitoring for Oracle Private Cloud Appliance: a microservice for triaging unhealthy services and a RabbitMQ health-check tool.</p><div class="sx-s sx-tech">Python, Kubernetes, Prometheus, Loki, RabbitMQ, Grafana.</div></div><div class="sx-g"><div class="sx-ct">Kart to Kitchen</div><div class="sx-s" style="margin-top: 2px;">Software Engineering Intern (Backend)</div><div class="sx-s sx-k3">March to October 2020</div><p class="sx-p" style="margin-top: 12px;">Remote. REST API development for a food-delivery service: secure login and merchant CRUD operations, with the backend deployed on AWS EC2.</p><div class="sx-s sx-tech">PHP, MySQL, Linux.</div></div></div></div></div></div></div>
+<div class="sx-item" id="paper"><button type="button" class="sx-row sx-er" aria-expanded="false" aria-controls="paper-more"><span><span class="sx-t sx-d">Dynamic Early Exit for LLM Inference</span><span class="sx-s">December 2024<span class="sx-w">. A Georgia Tech course paper.</span></span></span><span><span class="sx-en sx-d">4</span><span class="sx-s sx-nc">benchmarks. We did not beat the baseline.</span></span><span class="sx-plus" aria-hidden="true"></span></button><div class="sx-exp" id="paper-more"><div><div class="sx-body"><div class="sx-pts sx-c3 sx-mt"><p class="sx-p"><strong>We added per-token early-exit heuristics on top of Meta's LayerSkip framework</strong> and evaluated them on four benchmarks.</p><p class="sx-p"><strong>The heuristics traded speed against output quality in different ways.</strong> We did not beat the baseline.</p><div><p class="sx-p">3 of us on the team, contributing about equally at each stage.</p></div></div><div class="sx-links"><a class="sx-pill" href="assets/dynamic-early-exit-llm-inference.pdf">Paper (redacted) ↗</a></div></div></div></div></div></div>
+</main>
+<footer class="sx-foot"><div class="sx-s sx-fn">Daniel Carrera</div><nav aria-label="Profiles, again"><a href="https://github.com/daniel-carrera">GitHub</a><a href="https://linkedin.com/in/danielxcarrera">LinkedIn</a></nav></footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
